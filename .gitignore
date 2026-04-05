@@ -1,0 +1,49 @@
+# Dummy-Robot Git忽略文件
+
+# 编译生成的文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 编译目录
+build/
+build-*/
+
+#  IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 配置文件
+*.ini
+*.cfg
+*.conf
+
+# 环境变量文件
+.env
+
+# 测试文件
+/test/
+
+# 文档生成文件
+/doc/
+
+# 3D打印文件
+*.gcode
+*.stl
+
+# 其他
+.DS_Store
+Thumbs.db
